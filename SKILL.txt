@@ -1,0 +1,13 @@
+Founder / Decision Maker
+↓
+AI Project Planner
+↓
+Global Supervisor & Manager
+↓
+4 Core Business Ports
+• Frontend Execution & Audit AI
+• Backend Execution & Audit AI
+• Design Execution & Audit AI
+• Test Execution & Audit AI
+↓
+Final Product Delivery

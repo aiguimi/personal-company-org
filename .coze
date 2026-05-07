@@ -1,0 +1,6 @@
+[skill]
+  skill_package = "personal-company-org.skill"
+  name = "personal-company-org"
+  description = "帮助个人创业者快速搭建专属AI虚拟团队组织架构；当用户想开公司、做项目、创业或需要配置AI团队但不知如何分工时使用"
+  project_name = "组织架构技能"
+  project_description = "快速搭建个人AI团队架构"
