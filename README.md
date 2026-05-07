@@ -1,4 +1,6 @@
-
+# Personal Company Organization Architecture
+> Build your AI virtual team in minutes, not months.
+> 👉 中文详细说明请查看：[SKILL.md](./SKILL.md)
 ---
 
 ## 📊 Complexity-Based Scaling / 分级配置
